@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/png" href="%PUBLIC_URL%/Stylish logo for Sanctuary Bank (1).png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0A3D2E" />
+    <meta name="description" content="Santuary - Where Your Money Moves With Purpose" />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/Stylish logo for Sanctuary Bank (1).png" />
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <title>Santuary - Where Your Money Moves With Purpose</title>
+    
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      
+      body {
+        font-family: 'DM Sans', sans-serif;
+        color: #0D1F17;
+        background-color: #F4F6F4;
+      }
+      
+      h1, h2, h3, h4, h5, h6 {
+        font-family: 'Playfair Display', serif;
+      }
+      
+      code, pre {
+        font-family: 'JetBrains Mono', monospace;
+      }
+      
+      .shimmer {
+        background: linear-gradient(90deg, transparent, rgba(201, 168, 76, 0.3), transparent);
+        background-size: 200% 100%;
+        animation: shimmer 2s infinite;
+      }
+      
+      @keyframes shimmer {
+        0% { background-position: -200% 0; }
+        100% { background-position: 200% 0; }
+      }
+      
+      @keyframes marquee {
+        0% { transform: translateX(0%); }
+        100% { transform: translateX(-50%); }
+      }
+      
+      .marquee {
+        animation: marquee 20s linear infinite;
+      }
+      
+      .page-transition {
+        animation: fadeIn 0.3s ease-in;
+      }
+      
+      @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+      
+      .hover-lift {
+        transition: all 0.2s ease;
+      }
+      
+      .hover-lift:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 12px 24px rgba(10, 61, 46, 0.15);
+      }
+      
+      .gold-accent {
+        position: relative;
+      }
+      
+      .gold-accent::after {
+        content: '';
+        position: absolute;
+        bottom: -2px;
+        left: 50%;
+        width: 0;
+        height: 2px;
+        background-color: #C9A84C;
+        transition: all 0.3s ease;
+        transform: translateX(-50%);
+      }
+      
+      .gold-accent:hover::after {
+        width: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+  </body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "projectId": "9425f3a0-68f0-4a18-bf4b-753af1456ee5",
+  "createdAt": 1772963115194,
+  "startupCommands": [
+    "Set-Location \"C:\\Users\\DANE\\Documents\\website\\Banking station\\backend\"; node server-enhanced.js &",
+    "Set-Location \"C:\\Users\\DANE\\Documents\\website\\Banking station\"; npx react-scripts start"
+  ],
+  "templateId": "any"
+}
